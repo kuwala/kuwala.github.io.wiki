@@ -1,0 +1,1 @@
+This project is part Game, part Art, and part Controller. A re-envisioning of a Simon Says game with a cute 3d Printed Sphinx Cat Enclosure. The physical Component sends MIDI music notes to the pc to be interpreted as notes being played. I am working on adding a multiplayer mode with 2 Sphinxes and Also using the Sphinx to control a Unity game for an added experience. 
